@@ -1,6 +1,6 @@
 # Software Supply Chain Security Series website
 
-The website for the Software Supply Chain Security Series, a series of the
+[The website for the Software Supply Chain Security Series](https://software-supply-chain-security-series.github.io/), a series of the
 [Joint Development Foundation](https://jointdevelopment.org/). The series
 publishes standards for widely used software supply chain security
 technologies.
